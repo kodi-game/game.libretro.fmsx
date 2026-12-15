@@ -24,6 +24,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Microsoft - MSX (fMSX)</summary>
 		<summary lang="cs_CZ">Microsoft - MSX (fMSX)</summary>
 		<summary lang="da_DK">Microsoft - MSX (fMSX)</summary>
 		<summary lang="en_GB">Microsoft - MSX (fMSX)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">Microsoft — MSX (fMSX)</summary>
 		<summary lang="sv_SE">Microsoft - MSX (fMSX)</summary>
 		<summary lang="zh_CN">Microsoft - MSX (fMSX)</summary>
+		<description lang="ca_ES">fMSX és un emulador de MSX escrit per Marat Fayzullin. Emula els ordinadors domèstics de 8 bits MSX, MSX2 i MSX2+.</description>
 		<description lang="cs_CZ">fMSX je emulátor MSX napsaný Maratem Fayzullinem. Emuluje 8bitové domácí počítače MSX, MSX2 a MSX2+.</description>
 		<description lang="da_DK">fMSX er en MSX-emulator skrevet af Marat Fayzullin. Den emulerer MSX, MSX2 og MSX2+ 8-bit hjemmecomputere.</description>
 		<description lang="de_DE">fMSX ist ein von Marat Fayzullin geschriebener MSX-Emulator. Er emuliert MSX, MSX2 und MSX2+ 8-Bit-Heimcomputer.</description>
@@ -43,6 +45,7 @@
 		<description lang="ru_RU">fMSX — это эмулятор MSX, написанный Маратом Файзуллиным. Он эмулирует 8-битные домашние компьютеры MSX, MSX2 и MSX2+.</description>
 		<description lang="sv_SE">fMSX är en MSX-emulator skriven av Marat Fayzullin. Den emulerar MSX, MSX2 och MSX2+ 8-bitars hemdatorer.</description>
 		<description lang="zh_CN">fMSX 是由 Marat Fayzullin 编写的 MSX 模拟器。它模拟 MSX、MSX2 和 MSX2+ 8位家用计算机。</description>
+		<disclaimer lang="ca_ES">Crèdit de la imatge: Garage Research Emulators</disclaimer>
 		<disclaimer lang="cs_CZ">Autor obrázku: Garage Research Emulators</disclaimer>
 		<disclaimer lang="da_DK">Billedkreditering: Garage Research Emulators</disclaimer>
 		<disclaimer lang="de_DE">Bildnachweis: Garage Research Emulators</disclaimer>
